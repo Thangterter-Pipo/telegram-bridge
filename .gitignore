@@ -1,0 +1,4 @@
+# Real config contains a bot token — never commit it.
+telegram_bridge.json
+__pycache__/
+*.pyc

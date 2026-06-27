@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "token": "PASTE_YOUR_BOTFATHER_TOKEN_HERE",
+  "allowed_chat_ids": [123456789],
+  "poll_interval": 2.0,
+  "reply_timeout": 240,
+  "miniapp_url": "https://your-domain.example/scripts/miniapp.html"
+}
